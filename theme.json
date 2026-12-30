@@ -1,0 +1,211 @@
+{
+  "name": "Cobre Industrial",
+  "author": "jmmalave19",
+  "price": 0,
+  "description": "An industrial copper theme featuring an oxidised brown background with brushed steel accents and a right-aligned bordered card sidebar. Features a floating tab bar, a dotted toggle button with 180-degree active rotation, and remix-icon file visuals.",
+  "isDark": true,
+  "primaryColor": "#d97706",
+  "header": {
+    "background": "#241a16",
+    "titleColor": "#fcd34d",
+    "subtitleColor": "#9ca3af",
+    "iconColor": "#d97706",
+    "borderColor": "#382820",
+    "height": 46,
+    "sidebarToggleBackground": "transparent",
+    "sidebarToggleIconColor": "#a69590",
+    "sidebarToggleActiveBackground": "#b45309",
+    "sidebarToggleActiveIconColor": "#ffffff",
+    "sidebarToggleBorderRadius": 10,
+    "sidebarToggleSize": 36,
+    "sidebarToggleIconSize": 20,
+    "sidebarTogglePadding": 6,
+    "sidebarToggleMarginX": 8,
+    "sidebarToggleBorderWidth": 0,
+    "sidebarToggleBorderStyle": "none",
+    "sidebarToggleBorderColor": "#f59e0b",
+    "sidebarToggleActiveBorderColor": "#d97706",
+    "sidebarToggleIconStyle": "grid",
+    "sidebarToggleActiveRotation": 0,
+    "sidebarToggleActiveScale": 0.92,
+    "sidebarToggleTransitionMs": 200,
+    "sidebarToggleOpacity": 1,
+    "sidebarToggleShadowEnabled": false,
+    "sidebarToggleShadowColor": "#000000",
+    "sidebarToggleShadowBlur": 0,
+    "sidebarToggleBackdropBlur": 0
+  },
+  "activeFilesBar": {
+    "background": "#241a16",
+    "activeTabBackground": "#2d201a",
+    "inactiveTabBackground": "#1c1411",
+    "activeTabText": "#fcd34d",
+    "inactiveTabText": "#9ca3af",
+    "activeTabBorder": "#d97706",
+    "borderBottom": "#382820",
+    "style": "floating",
+    "showCloseButton": true,
+    "showFileIcons": true,
+    "tabHeight": 40,
+    "tabFontSize": 12,
+    "tabPadding": 13
+  },
+  "sidebar": {
+    "background": "#241a16",
+    "headerBackground": "#2d201a",
+    "textColor": "#e5e7eb",
+    "textMuted": "#9ca3af",
+    "hoverBackground": "#382820",
+    "activeItemBackground": "#382820",
+    "activeItemText": "#fcd34d",
+    "borderColor": "#4a3528",
+    "borderWidth": 1,
+    "borderStyle": "solid",
+    "borderRadius": 12,
+    "iconTint": "#d97706",
+    "folderColor": "#f59e0b",
+    "iconPack": "codicon",
+    "iconColorMode": "monochrome",
+    "iconSize": 16,
+    "showTreeLines": false,
+    "width": 258,
+    "style": "bordered-card",
+    "position": "right",
+    "verticalMode": "centered",
+    "floatingOffset": 12,
+    "backdropBlur": 0,
+    "backgroundOpacity": 0.9,
+    "overlayMode": "dark",
+    "overlayColor": "#000000",
+    "overlayOpacity": 0.5,
+    "overlayBlur": 0,
+    "transitionEffect": "slide",
+    "transitionDuration": 300,
+    "navBackground": "#1c1411",
+    "navIconColor": "#9ca3af",
+    "navActiveBackground": "#2d201a",
+    "navActiveIconColor": "#d97706"
+  },
+  "editor": {
+    "background": "#1c1411",
+    "foreground": "#d4b8a8",
+    "selection": "#4a3528",
+    "lineNumbers": "#785c4d",
+    "activeLine": "#241a16",
+    "cursor": "#d97706",
+    "fontSize": 13,
+    "lineHeight": 1.5,
+    "textShadow": {
+      "enabled": false,
+      "color": "#000000",
+      "opacity": 0,
+      "blur": 0,
+      "offsetX": 0,
+      "offsetY": 0
+    },
+    "syntaxShadows": {
+      "keyword": {
+        "enabled": false
+      },
+      "string": {
+        "enabled": false
+      },
+      "comment": {
+        "enabled": false
+      },
+      "function": {
+        "enabled": false
+      },
+      "number": {
+        "enabled": false
+      },
+      "variable": {
+        "enabled": false
+      },
+      "operator": {
+        "enabled": false
+      },
+      "type": {
+        "enabled": false
+      }
+    },
+    "syntaxShadowOpacity": 0.45,
+    "syntax": {
+      "keyword": "#f59e0b",
+      "string": "#34d399",
+      "comment": "#785c4d",
+      "function": "#60a5fa",
+      "number": "#f472b6",
+      "variable": "#d4b8a8",
+      "operator": "#9ca3af",
+      "type": "#fbbf24"
+    }
+  },
+  "quickTools": {
+    "visible": true,
+    "height": 36,
+    "background": "#241a16",
+    "buttonBackground": "#2d201a",
+    "textColor": "#d4b8a8",
+    "accentTextColor": "#fcd34d",
+    "borderColor": "#382820"
+  },
+  "ui": {
+    "popupBackground": "#241a16",
+    "popupText": "#d4b8a8",
+    "popupActiveBackground": "#382820",
+    "popupBorderColor": "#4a3528",
+    "borderWidth": 1,
+    "borderStyle": "solid",
+    "buttonBackground": "#d97706",
+    "buttonText": "#1c1411",
+    "buttonActiveBackground": "#b45309",
+    "scrollbarColor": "#4a3528",
+    "errorColor": "#ef4444",
+    "linkColor": "#60a5fa",
+    "cornerRadius": 4,
+    "backdropBlur": 0,
+    "backgroundOpacity": 0.95,
+    "overlayMode": "dark",
+    "overlayColor": "#000000",
+    "overlayOpacity": 0.5,
+    "overlayBlur": 0
+  },
+  "shadows": {
+    "enabled": true,
+    "preset": "elevated",
+    "color": "#000000",
+    "opacity": 0.35,
+    "blur": 12,
+    "spread": 0,
+    "offsetX": 0,
+    "offsetY": 4,
+    "applyToSidebar": true,
+    "applyToWindows": true,
+    "applyToHeader": false,
+    "applyToTabs": false
+  },
+  "terminal": {
+    "background": "#1c1411",
+    "foreground": "#d4b8a8",
+    "cursor": "#d97706",
+    "cursorAccent": "#1c1411",
+    "selectionBackground": "#4a3528",
+    "black": "#362b26",
+    "red": "#ef4444",
+    "green": "#34d399",
+    "yellow": "#f472b6",
+    "blue": "#f59e0b",
+    "magenta": "#60a5fa",
+    "cyan": "#d97706",
+    "white": "#b79e90",
+    "brightBlack": "#785c4d",
+    "brightRed": "#f36d6d",
+    "brightGreen": "#61ddaf",
+    "brightYellow": "#f691c6",
+    "brightBlue": "#f7b341",
+    "brightMagenta": "#83b9fb",
+    "brightCyan": "#e1953d",
+    "brightWhite": "#e0ccc0"
+  }
+}
